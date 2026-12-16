@@ -5,7 +5,7 @@
     "pitch": 3,
     "pitchNarrow": 2,
     "colorMode": "picture",
-    "minSize": 0.1,
+    "minSize": 0.25,
     "cursor": true,
     "scrollbar": true,
     "grid": "window",
