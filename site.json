@@ -291,10 +291,19 @@
         ]
       },
       {
-        "type": "button",
-        "text": "All of the work",
-        "to": "work",
-        "icon": "arrow-right"
+        "type": "row",
+        "blocks": [
+          {
+            "type": "button",
+            "text": "All of the work",
+            "to": "work",
+            "icon": "arrow-right"
+          },
+          {
+            "type": "snake",
+            "text": "Or eat this page"
+          }
+        ]
       }
     ],
     "work": [
@@ -1470,6 +1479,10 @@
           "text": "More contrast",
           "contrast": "toggle",
           "tip": "Join the dots into solid strokes"
+        },
+        {
+          "type": "snake",
+          "text": "Eat this page"
         }
       ]
     }
