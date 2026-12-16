@@ -1,0 +1,1153 @@
+{
+  "title": "James Crook",
+  "theme": {
+    "preset": "led",
+    "pitch": 3,
+    "pitchNarrow": 2,
+    "colorMode": "picture",
+    "minSize": 0.1,
+    "cursor": true,
+    "scrollbar": true,
+    "width": 1020
+  },
+  "start": "home",
+  "nav": [
+    {
+      "text": "Home",
+      "to": "home"
+    },
+    {
+      "text": "Work",
+      "to": "work"
+    },
+    {
+      "text": "About",
+      "to": "about"
+    },
+    {
+      "text": "Contact",
+      "to": "contact"
+    }
+  ],
+  "pages": {
+    "home": [
+      {
+        "type": "split",
+        "sideWidth": 110,
+        "mainWidth": 130,
+        "side": [
+          {
+            "type": "image",
+            "src": "assets/james.jpg",
+            "alt": "James Crook: a portrait in deep shadow, half the face lit, wearing glasses",
+            "ratio": "1/1",
+            "colorMode": "mono"
+          }
+        ],
+        "main": [
+          {
+            "type": "heading",
+            "text": "James Crook"
+          },
+          {
+            "type": "text",
+            "scale": 2,
+            "text": "Maker of colours and mover of shapes."
+          },
+          {
+            "type": "text",
+            "text": "I am a software engineer in Bristol, at Mercator Digital. I make tools, design systems and 3D things for the browser, mostly in plain JavaScript with nothing to install. I came to code from documentary photography, and it shows: I care how a thing looks, and that everyone can use it."
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "button",
+                "text": "See my work",
+                "to": "work",
+                "icon": "arrow-right"
+              },
+              {
+                "type": "button",
+                "text": "James on GitHub",
+                "href": "https://github.com/JoniBach"
+              },
+              {
+                "type": "button",
+                "text": "James on LinkedIn",
+                "href": "https://www.linkedin.com/in/james-crook-492652185"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule",
+        "dashed": true
+      },
+      {
+        "type": "grid",
+        "min": 50,
+        "blocks": [
+          {
+            "type": "stat",
+            "value": "150",
+            "label": "Public repositories"
+          },
+          {
+            "type": "stat",
+            "value": "2019",
+            "label": "Writing code since"
+          },
+          {
+            "type": "stat",
+            "value": "0",
+            "label": "Dependencies, where I can"
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Three to start with"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "dot-screen"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "JavaScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "WebGL"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Accessibility"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Pictures, video and whole websites drawn as a grid of tiny circles. An engine, 48 page components and a builder that makes a site from one JSON file. This site is made with it: every word and picture here is dots, with real HTML underneath for keyboards and screen readers."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Live",
+                    "label": "Live: dot-screen",
+                    "href": "https://jonibach.github.io/dot-screen/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: dot-screen on GitHub",
+                    "href": "https://github.com/JoniBach/dot-screen"
+                  },
+                  {
+                    "type": "button",
+                    "text": "npm",
+                    "label": "npm: dot-screen",
+                    "href": "https://www.npmjs.com/package/dot-screen"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "rulecad"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "JavaScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "CAD"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "3D printing"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A kit for designing physical things you can trace, check, share and print. Designs are written as rules, checked for printing and fit before they reach the printer, and shared as a link. Small libraries with no dependencies, the same in a browser and in Node."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Docs",
+                    "label": "Docs: rulecad",
+                    "href": "https://jonibach.github.io/rulecad/docs/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: rulecad on GitHub",
+                    "href": "https://github.com/JoniBach/rulecad"
+                  },
+                  {
+                    "type": "button",
+                    "text": "npm",
+                    "label": "npm: rulecad",
+                    "href": "https://www.npmjs.com/package/@rulecad/cad"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Geo Puck"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "TypeScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Svelte"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Three.js"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Any place on Earth as a terrain model on a compass plinth: real heights, map lines and place names, the real sun and moon for the time of day there, and today's weather. All from free, open data, with no keys and no server."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Demo",
+                    "label": "Demo: Geo Puck",
+                    "href": "https://geo-globe-seven.vercel.app",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Geo Puck on GitHub",
+                    "href": "https://github.com/JoniBach/geo-puck"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "text": "All of the work",
+        "to": "work",
+        "icon": "arrow-right"
+      }
+    ],
+    "work": [
+      {
+        "type": "heading",
+        "text": "Work"
+      },
+      {
+        "type": "text",
+        "text": "These are my own projects, made in the open. Most are libraries: small, free to use, and written so that the next person can read them."
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Libraries and tools"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "dot-screen"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "JavaScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "WebGL"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Accessibility"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Pictures, video and whole websites drawn as a grid of tiny circles. An engine, 48 page components and a builder that makes a site from one JSON file. This site is made with it: every word and picture here is dots, with real HTML underneath for keyboards and screen readers."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Live",
+                    "label": "Live: dot-screen",
+                    "href": "https://jonibach.github.io/dot-screen/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: dot-screen on GitHub",
+                    "href": "https://github.com/JoniBach/dot-screen"
+                  },
+                  {
+                    "type": "button",
+                    "text": "npm",
+                    "label": "npm: dot-screen",
+                    "href": "https://www.npmjs.com/package/dot-screen"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "rulecad"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "JavaScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "CAD"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "3D printing"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A kit for designing physical things you can trace, check, share and print. Designs are written as rules, checked for printing and fit before they reach the printer, and shared as a link. Small libraries with no dependencies, the same in a browser and in Node."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Docs",
+                    "label": "Docs: rulecad",
+                    "href": "https://jonibach.github.io/rulecad/docs/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: rulecad on GitHub",
+                    "href": "https://github.com/JoniBach/rulecad"
+                  },
+                  {
+                    "type": "button",
+                    "text": "npm",
+                    "label": "npm: rulecad",
+                    "href": "https://www.npmjs.com/package/@rulecad/cad"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Geo Puck"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "TypeScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Svelte"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Three.js"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Any place on Earth as a terrain model on a compass plinth: real heights, map lines and place names, the real sun and moon for the time of day there, and today's weather. All from free, open data, with no keys and no server."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Demo",
+                    "label": "Demo: Geo Puck",
+                    "href": "https://geo-globe-seven.vercel.app",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Geo Puck on GitHub",
+                    "href": "https://github.com/JoniBach/geo-puck"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Facely"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "JavaScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "TensorFlow.js"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Three.js"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A browser library that makes a 3D face from a photograph of one, using TensorFlow.js for landmarks and depth and Three.js to draw it."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Facely on GitHub",
+                    "href": "https://github.com/JoniBach/facely"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Design systems"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Glass"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Design system"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "CSS"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Agents"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A design system for a display behind a two-way mirror, built for the AI agents that write to it. Black is the mirror and light is the only material. Content arrives as plain text and is trimmed to fit before it reaches the glass."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Guide",
+                    "label": "Guide: Glass",
+                    "href": "https://jonibach.github.io/glass/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Glass on GitHub",
+                    "href": "https://github.com/JoniBach/glass"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Postcard"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Design system"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "CSS"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "WCAG AAA"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A warm, playful style guide in plain CSS: paper, pastel fills, slate ink and one terracotta accent. Whimsy without giving up reading: every text colour reaches 7:1 contrast in every theme."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Guide",
+                    "label": "Guide: Postcard",
+                    "href": "https://jonibach.github.io/postcard-styleguide/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Postcard on GitHub",
+                    "href": "https://github.com/JoniBach/postcard-styleguide"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Talks and teaching"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "3D in the browser"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Talk"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Three.js"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Vanilla JS"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "The code for a talk on making 3D for the web: a first sphere, then four workbooks that zoom in from the whole world to something you can hold. Each is one plain HTML file. The aim was to make 3D feel achievable, not impressive."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Open",
+                    "label": "Open: 3D in the browser",
+                    "href": "https://jonibach.github.io/browser-3d-workbooks/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: 3D in the browser on GitHub",
+                    "href": "https://github.com/JoniBach/browser-3d-workbooks"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Frameworkshop"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Workshop"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "TypeScript"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Deno"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "One small app, the same form with validation and a saved value, built six times: in Angular, React, Vue, Svelte and Solid, on one Deno back end. A workshop for comparing how each framework says the same thing."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Frameworkshop on GitHub",
+                    "href": "https://github.com/JoniBach/frameworkshop-modules"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Research"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "fnd-microstates"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Python"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "EEG"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Research"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A research tool that measures EEG microstates in resting recordings, to test a published finding about functional neurological disorder. A first test on open data shows routine clinical EEG can measure the durations well enough to compare groups. For research only."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Results",
+                    "label": "Results: fnd-microstates",
+                    "href": "https://jonibach.github.io/fnd-microstates/",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: fnd-microstates on GitHub",
+                    "href": "https://github.com/JoniBach/fnd-microstates"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Music"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Interactive Tonnetz"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Svelte"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Music"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "A musical lattice in which each point is a note. Move across it to hear how pitches relate and to find the shapes that chords make."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Play",
+                    "label": "Play: Interactive Tonnetz",
+                    "href": "https://tonnetz-lilac.vercel.app",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Interactive Tonnetz on GitHub",
+                    "href": "https://github.com/JoniBach/tonnetz"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "The story of written music"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Svelte"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "D3"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "Music"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "An interactive history of how music came to be written down, from harmonic ratios and neumes to the staff and beyond."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Explore",
+                    "label": "Explore: The story of written music",
+                    "href": "https://music-vis-history.vercel.app",
+                    "icon": "arrow-right"
+                  },
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: The story of written music on GitHub",
+                    "href": "https://github.com/JoniBach/music-vis-history"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Hardware"
+      },
+      {
+        "type": "grid",
+        "min": 150,
+        "blocks": [
+          {
+            "type": "card",
+            "blocks": [
+              {
+                "type": "heading",
+                "level": 3,
+                "text": "Keebach"
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "badge",
+                    "text": "Hardware"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "C"
+                  },
+                  {
+                    "type": "badge",
+                    "text": "SvelteKit"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Keyboards of my own design: circuit boards, firmware in C, and a storefront where a build is priced, checked for fit and previewed in 3D as it is put together."
+              },
+              {
+                "type": "row",
+                "blocks": [
+                  {
+                    "type": "button",
+                    "text": "Code",
+                    "label": "Code: Keebach on GitHub",
+                    "href": "https://github.com/JoniBach/keebach-website"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "There is more on [my GitHub profile](https://github.com/JoniBach?tab=repositories)."
+      }
+    ],
+    "about": [
+      {
+        "type": "heading",
+        "text": "About"
+      },
+      {
+        "type": "text",
+        "text": "I trained as a documentary photographer in Cardiff, and before that I spent my time in orchestras and on stage. In 2019 I retrained as a software engineer. Pictures and music are still in most of what I make."
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "The path"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Now: Mercator Digital. Software engineer.",
+          "2021: Cureoscity. Engineer at a new startup.",
+          "2020: Raytheon. Full stack developer.",
+          "2019 to 2020: Deloitte Digital. A placement in software engineering, full stack and business analysis.",
+          "2019: a bootcamp, where I retrained as a software engineer.",
+          "2015 to 2018: Cardiff. A degree in documentary photography."
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "How I work"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Plain web technology first. A page of vanilla JavaScript outlives every framework.",
+          "No dependencies where I can help it, and no build step to get started.",
+          "Accessible from the start: real HTML underneath, contrast measured, tested with a keyboard.",
+          "Checked, not assumed. If a design is to be printed or a page to be read, a test says so first.",
+          "In the open. Public, permissive licences, and documentation that stands alone."
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "What I use"
+      },
+      {
+        "type": "row",
+        "blocks": [
+          {
+            "type": "badge",
+            "text": "JavaScript"
+          },
+          {
+            "type": "badge",
+            "text": "TypeScript"
+          },
+          {
+            "type": "badge",
+            "text": "Svelte"
+          },
+          {
+            "type": "badge",
+            "text": "React"
+          },
+          {
+            "type": "badge",
+            "text": "Three.js"
+          },
+          {
+            "type": "badge",
+            "text": "WebGL"
+          },
+          {
+            "type": "badge",
+            "text": "D3"
+          },
+          {
+            "type": "badge",
+            "text": "CSS"
+          },
+          {
+            "type": "badge",
+            "text": "Node"
+          },
+          {
+            "type": "badge",
+            "text": "Deno"
+          },
+          {
+            "type": "badge",
+            "text": "Python"
+          },
+          {
+            "type": "badge",
+            "text": "Kotlin"
+          },
+          {
+            "type": "badge",
+            "text": "Scala"
+          },
+          {
+            "type": "badge",
+            "text": "C"
+          }
+        ]
+      },
+      {
+        "type": "button",
+        "text": "Get in touch",
+        "to": "contact",
+        "icon": "arrow-right"
+      }
+    ],
+    "contact": [
+      {
+        "type": "heading",
+        "text": "Contact"
+      },
+      {
+        "type": "text",
+        "text": "The best way to reach me is a message on LinkedIn. For anything about a project, open an issue on its repository and I will see it."
+      },
+      {
+        "type": "row",
+        "blocks": [
+          {
+            "type": "button",
+            "text": "Message James on LinkedIn",
+            "href": "https://www.linkedin.com/in/james-crook-492652185",
+            "icon": "arrow-right"
+          },
+          {
+            "type": "button",
+            "text": "JoniBach on GitHub",
+            "href": "https://github.com/JoniBach"
+          },
+          {
+            "type": "button",
+            "text": "jonibach on npm",
+            "href": "https://www.npmjs.com/~jonibach"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "I am in Bristol, in the UK."
+      }
+    ]
+  },
+  "footer": [
+    {
+      "type": "text",
+      "text": "Made of dots with [dot-screen](https://github.com/JoniBach/dot-screen). The words are real text underneath."
+    },
+    {
+      "type": "row",
+      "blocks": [
+        {
+          "type": "button",
+          "text": "Less movement",
+          "motion": "toggle",
+          "tip": "Stop whatever moves by itself"
+        },
+        {
+          "type": "button",
+          "text": "More contrast",
+          "contrast": "toggle",
+          "tip": "Join the dots into solid strokes"
+        }
+      ]
+    }
+  ]
+}
