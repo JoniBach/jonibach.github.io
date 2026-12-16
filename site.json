@@ -8,6 +8,7 @@
     "minSize": 0.1,
     "cursor": true,
     "scrollbar": true,
+    "grid": "window",
     "width": 1020
   },
   "start": "home",
@@ -23,6 +24,10 @@
     {
       "text": "About",
       "to": "about"
+    },
+    {
+      "text": "CV",
+      "to": "cv"
     },
     {
       "text": "Contact",
@@ -982,26 +987,6 @@
         "type": "heading",
         "level": 2,
         "scale": 2,
-        "text": "The path"
-      },
-      {
-        "type": "list",
-        "items": [
-          "Now: Mercator Digital. Software engineer.",
-          "2021: Cureoscity. Engineer at a new startup.",
-          "2020: Raytheon. Full stack developer.",
-          "2019 to 2020: Deloitte Digital. A placement in software engineering, full stack and business analysis.",
-          "2019: a bootcamp, where I retrained as a software engineer.",
-          "2015 to 2018: Cardiff. A degree in documentary photography."
-        ]
-      },
-      {
-        "type": "rule"
-      },
-      {
-        "type": "heading",
-        "level": 2,
-        "scale": 2,
         "text": "How I work"
       },
       {
@@ -1085,10 +1070,278 @@
         ]
       },
       {
-        "type": "button",
-        "text": "Get in touch",
-        "to": "contact",
-        "icon": "arrow-right"
+        "type": "row",
+        "blocks": [
+          {
+            "type": "button",
+            "text": "Read my CV",
+            "to": "cv",
+            "icon": "arrow-right"
+          },
+          {
+            "type": "button",
+            "text": "Get in touch",
+            "to": "contact"
+          }
+        ]
+      }
+    ],
+    "cv": [
+      {
+        "type": "heading",
+        "text": "CV"
+      },
+      {
+        "type": "text",
+        "scale": 2,
+        "text": "James Crook. Software engineer, Bristol."
+      },
+      {
+        "type": "text",
+        "text": "A software engineer who came to code from documentary photography. I build for the browser: tools, design systems, data pictures and 3D, with accessibility and plain web technology first. Outside work I publish open libraries and give workshops."
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Experience"
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Mercator Digital"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "Now"
+              },
+              {
+                "type": "badge",
+                "text": "Software engineer"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Software engineering. Alongside the work I give talks, among them one on making 3D for the browser."
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Cureoscity"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "2021"
+              },
+              {
+                "type": "badge",
+                "text": "Engineer"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Joined a new startup as one of its engineers."
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Raytheon"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "2020"
+              },
+              {
+                "type": "badge",
+                "text": "Full stack developer"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Full stack development."
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Deloitte Digital"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "2019 to 2020"
+              },
+              {
+                "type": "badge",
+                "text": "Placement"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "An industrial placement in software engineering: full stack development and business analysis, in agile teams using Scrum and Kanban."
+          }
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Education"
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Software engineering bootcamp"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "2019"
+              },
+              {
+                "type": "badge",
+                "text": "Retraining"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Retrained from photography to software engineering."
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "blocks": [
+          {
+            "type": "heading",
+            "level": 3,
+            "scale": 2,
+            "text": "Cardiff"
+          },
+          {
+            "type": "row",
+            "blocks": [
+              {
+                "type": "badge",
+                "text": "2015 to 2018"
+              },
+              {
+                "type": "badge",
+                "text": "Degree"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Documentary photography. I photographed religious communities and showed the work in galleries."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Certificate: MongoDB Basics (M001), MongoDB, 2020."
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Skills"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Languages: JavaScript, TypeScript, Python, Kotlin, Scala, C.",
+          "Front end: Svelte, React, Vue, Angular, Solid, plain web components, CSS.",
+          "Graphics: Three.js, WebGL shaders, D3, canvas and SVG.",
+          "Practice: accessibility to WCAG 2.2, design systems, automated browser testing with Playwright, agile delivery.",
+          "Making: parametric CAD for 3D printing, keyboard electronics and firmware."
+        ]
+      },
+      {
+        "type": "rule"
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "scale": 2,
+        "text": "Selected projects"
+      },
+      {
+        "type": "list",
+        "items": [
+          "dot-screen: a rendering engine and design system that draws whole websites in dots. 48 components, audited to WCAG AAA.",
+          "rulecad: a kit of dependency-free libraries for designing, checking and sharing printable objects, published on npm.",
+          "Geo Puck: any place on Earth as a live 3D terrain model, from open data.",
+          "Glass and Postcard: two design systems, one for a mirror display written to by AI agents, one warm and playful with 7:1 contrast throughout."
+        ]
+      },
+      {
+        "type": "row",
+        "blocks": [
+          {
+            "type": "button",
+            "text": "See the work",
+            "to": "work",
+            "icon": "arrow-right"
+          },
+          {
+            "type": "button",
+            "text": "Get in touch",
+            "to": "contact"
+          }
+        ]
       }
     ],
     "contact": [
