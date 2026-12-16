@@ -33,10 +33,11 @@ await new Promise((done) => server.listen(0, '127.0.0.1', done));
 const base = `http://127.0.0.1:${server.address().port}`;
 
 const DESCRIPTION =
-  'James Crook: software engineer in Bristol. Tools, design systems and 3D for the browser, made in the open. A portfolio drawn entirely in dots.';
+  'James Crook: front end developer in Bristol. Tools, design systems and 3D for the browser, made in the open. A portfolio drawn entirely in dots.';
 const browser = await chromium.launch({ channel: 'chrome' });
 const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
 page.on('pageerror', (error) => console.error('page error:', error.message));
+await page.exposeFunction('resize', (width) => page.setViewportSize({ width, height: 800 }));
 await page.goto(`${base}/blank`);
 const { html, failures } = await page.evaluate(async () => {
   const { dotSite } = await import('/dot/dot-site.js');
@@ -44,11 +45,15 @@ const { html, failures } = await page.evaluate(async () => {
   const json = await (await fetch('/site.json')).json();
   const site = dotSite(document.body, json, { hash: false });
   const failures = [];
-  for (const name of site.pages) {
-    site.go(name);
-    await new Promise((done) => setTimeout(done, 500));
-    for (const failure of audit(site.element).failures) {
-      failures.push(`${name}: ${failure.criterion} ${failure.message} ${failure.where.join(', ')}`);
+  // Check every page as a wide window and as a phone.
+  for (const width of [1280, 390]) {
+    await window.resize(width);
+    for (const name of site.pages) {
+      site.go(name);
+      await new Promise((done) => setTimeout(done, 500));
+      for (const failure of audit(site.element).failures) {
+        failures.push(`${name} at ${width}: ${failure.criterion} ${failure.message} ${failure.where.join(', ')}`);
+      }
     }
   }
   site.go(json.start);
