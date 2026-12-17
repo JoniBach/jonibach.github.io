@@ -302,6 +302,11 @@
           {
             "type": "snake",
             "text": "Or eat this page"
+          },
+          {
+            "type": "bubbles",
+            "text": "Or shoot it",
+            "labels": "JavaScript, Svelte, React, Three.js, D3"
           }
         ]
       }
@@ -1483,6 +1488,11 @@
         {
           "type": "snake",
           "text": "Eat this page"
+        },
+        {
+          "type": "bubbles",
+          "text": "Shoot this page",
+          "labels": "JavaScript, Svelte, React, Three.js, D3"
         }
       ]
     }

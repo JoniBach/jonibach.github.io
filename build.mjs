@@ -42,6 +42,14 @@ await page.goto(`${base}/blank`);
 const { html, failures } = await page.evaluate(async () => {
   const { dotSite, defineBlock } = await import('/dot/dot-site.js');
   await import('/dot/dot-snake.js');
+  await import('/dot/dot-bubbles.js');
+  // { "type": "bubbles", "text": "...", "labels": "..." }: a button that plays a bubble shooter on the page.
+  defineBlock('bubbles', (block) => {
+    const game = Object.assign(document.createElement('dot-bubbles'), { textContent: block.text ?? 'Shoot this page' });
+    game.setAttribute('page', '');
+    if (block.labels) game.setAttribute('labels', block.labels);
+    return game;
+  });
   // { "type": "snake", "text": "..." }: a button that lets a snake loose to eat the page.
   defineBlock('snake', (block) => Object.assign(document.createElement('dot-snake'), { textContent: block.text ?? 'Eat this page' }));
   const { audit } = await import('/dot/dot-audit.js');
@@ -81,6 +89,7 @@ const head =
   '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 8 8%22%3E%3Crect width=%228%22 height=%228%22/%3E%3Cg fill=%22%23fff%22%3E%3Ccircle cx=%222%22 cy=%222%22 r=%22.8%22/%3E%3Ccircle cx=%224%22 cy=%222%22 r=%22.8%22/%3E%3Ccircle cx=%226%22 cy=%222%22 r=%22.8%22/%3E%3Ccircle cx=%224%22 cy=%224%22 r=%22.8%22/%3E%3Ccircle cx=%222%22 cy=%226%22 r=%22.8%22/%3E%3Ccircle cx=%224%22 cy=%226%22 r=%22.8%22/%3E%3C/g%3E%3C/svg%3E">\n' +
   // Without scripts the real words show as ordinary text.
   '<noscript><style>body{background:#000;color:#fff;font:18px/1.6 system-ui,sans-serif;max-width:40em;margin:2em auto;padding:0 1em}a{color:#fff}section[hidden]{display:block}</style></noscript>\n';
-const scripts = '<script type="module" src="./dot/dot-snake.js"></script>\n';
+const scripts =
+  '<script type="module" src="./dot/dot-snake.js"></script>\n<script type="module" src="./dot/dot-bubbles.js"></script>\n';
 await writeFile(join(root, 'index.html'), html.replace('</head>', `${head}${scripts}</head>`));
 console.log(`index.html written: ${html.length} characters, audit clean at AAA on every page.`);
